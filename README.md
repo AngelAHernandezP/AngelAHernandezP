@@ -1,16 +1,56 @@
-## Hi there 👋
 
-<!--
-**AngelAHernandezP/AngelAHernandezP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<!-- Vista principal centrada -->
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<pre>
+                                                                                                              
+                                                                                                              
+                                                                                                              
+                                                                                                              
+                                           NNNNNNNNNNNNNNNNNNNN                                               
+                                      NNNNNNNNNNNNNNNNNNNNNNNNNN                                              
+                                   NNNNNNNNNNNNNNNNNNNNNNNNNNNNN                                              
+                                NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN         NNNNN                                 
+                              NNNNNNNNNNNNNNNN                         NNNNNNN                                
+                            NNNNNNNNNNNNNN                            NNNNNNNNN                               
+                           NNNNNNNNNNN                                NNNNNNNNN                               
+                         NNNNNNNNNNN                                    NNNNNN                                
+                        NNNNNNNNNN                                                                            
+                       NNNNNNNNN                    NNNNN                                                     
+                      NNNNNNNNN                NNNNNNNNNNNNNNN                   NNNNN                        
+                     NNNNNNNNN              NNNNNNNNNNNNNNNNNNNNN               NNNNNNN                       
+                    NNNNNNNNN              NNNNNNNNNNNNNNNNNNNNNNN              NNNNNNNN                      
+                    NNNNNNNN              NNNNNNNNNNNNNNNNNNNNNNNNN              NNNNNNNN                     
+                   NNNNNNNN              NNNNNNNNNNN     NNNNNNNNNNN             NNNNNNNN                     
+                   NNNNNNNN              NNNNNNNNN         NNNNNNNNN              NNNNNNNN                    
+                  NNNNNNNN              NNNNNNNNN          NNNNNNNNNN             NNNNNNNN                    
+                  NNNNNNNN              NNNNNNNNN           NNNNNNNNN             NNNNNNNN                    
+                  NNNNNNNN              NNNNNNNNN           NNNNNNNNN             NNNNNNNN                    
+                  NNNNNNNN              NNNNNNNNN           NNNNNNNNN             NNNNNNNN                    
+                  NNNNNNNN              NNNNNNNNN           NNNNNNNNN             NNNNNNNN                    
+                  NNNNNNNN              NNNNNNNNN           NNNNNNNNN             NNNNNNNN                    
+                   NNNNNNNN             NNNNNNNNN           NNNNNNNNN             NNNNNNNN                    
+                   NNNNNNNN             NNNNNNNNN           NNNNNNNNN            NNNNNNNNN                    
+                   NNNNNNNNN            NNNNNNNNN           NNNNNNNNN            NNNNNNNN                     
+                    NNNNNNNN            NNNNNNNNN           NNNNNNNNN           NNNNNNNN                      
+                     NNNNNNNN           NNNNNNNNN           NNNNNNNNN          NNNNNNNNN                      
+                      NNNNNNNNN                                               NNNNNNNNN                       
+                       NNNNNNNNN                                            NNNNNNNNNN                        
+                        NNNNNNNNN                                          NNNNNNNNNN                         
+                         NNNNNNNNNN                                      NNNNNNNNNNN                          
+                          NNNNNNNNNNN                                  NNNNNNNNNNN                            
+                            NNNNNNNNNNNNN                           NNNNNNNNNNNNN                             
+                              NNNNNNNNNNNNNN                    NNNNNNNNNNNNNNN                               
+                                NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN                                 
+                                  NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN                                    
+                                     NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN                                       
+                                         NNNNNNNNNNNNNNNNNNNNNNNNNN                                           
+                                                 NNNNNNNNNNN                                                  
+                                                                                                              
+                                                                                                              
+                                                                                                              
+</pre>
+
+</div>
+
